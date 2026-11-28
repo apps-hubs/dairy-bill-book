@@ -156,27 +156,58 @@ a:hover { text-decoration: underline; }
 .hero-points li { display: flex; align-items: center; gap: 8px; }
 .hero-points svg { width: 18px; height: 18px; color: var(--success); flex: none; }
 
-.hero-visual { position: relative; display: flex; justify-content: center; }
-.hero-visual img {
-  width: min(310px, 72vw); border-radius: 28px; box-shadow: var(--shadow-lg);
-  transform: rotate(2deg);
+/* Two phones (Home in front, Charts behind) on a soft glow, with two
+   small info chips. The box has a fixed height, so the hero stays compact. */
+.hero-visual { position: relative; height: 520px; }
+.hero-glow {
+  position: absolute; left: 50%; top: 50%; width: 440px; height: 440px; transform: translate(-50%, -50%);
+  border-radius: 50%; background: radial-gradient(circle, rgba(25, 118, 210, 0.35), rgba(66, 165, 245, 0.12) 45%, transparent 70%);
+  filter: blur(8px);
 }
-.hero-visual .floating {
-  position: absolute; left: 0; bottom: 14%;
+.phone {
+  position: absolute; height: auto;
+  filter: drop-shadow(0 24px 40px rgba(13, 37, 79, 0.35));
+}
+.phone-front { width: 228px; left: 50%; top: 22px; transform: translateX(-78%); z-index: 2; }
+.phone-back { width: 200px; left: 50%; top: 2px; transform: translateX(8%) rotate(6deg); opacity: 0.95; z-index: 1; }
+.chip {
+  position: absolute; z-index: 3; display: flex; align-items: center; gap: 10px;
   background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
-  padding: 12px 16px; box-shadow: var(--shadow); font-size: 14px; font-weight: 700;
-  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px 10px 10px; box-shadow: var(--shadow); line-height: 1.2;
+  animation: float 5s ease-in-out infinite;
 }
-.hero-visual .floating span { color: var(--success); font-size: 20px; }
+.chip strong { display: block; font-size: 14px; }
+.chip small { display: block; font-size: 12px; color: var(--text-3); }
+.chip-icon {
+  width: 32px; height: 32px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 16px;
+}
+.chip-icon.ok { background: rgba(22, 163, 74, 0.14); color: var(--success); }
+.chip-icon.up { background: var(--brand-soft); color: var(--brand); }
+.chip-top { left: 2%; top: 120px; }
+.chip-bottom { right: 2%; bottom: 70px; animation-delay: -2.5s; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
 
 @media (max-width: 860px) {
   .hero { padding: 36px 0 24px; }
-  .hero-grid { grid-template-columns: 1fr; gap: 36px; text-align: center; }
+  .hero-grid { grid-template-columns: 1fr; gap: 28px; text-align: center; }
   .hero .lead { margin-left: auto; margin-right: auto; }
   .hero-actions, .hero-points { justify-content: center; }
-  .hero-visual .floating { left: 50%; transform: translateX(-130%); }
+  .hero-visual { height: 470px; max-width: 420px; width: 100%; margin: 0 auto; }
+  .phone-front { width: 205px; }
+  .phone-back { width: 180px; }
+  .chip-top { left: 0; }
+  .chip-bottom { right: 0; }
 }
-@media (max-width: 480px) { .hero-visual .floating { display: none; } }
+@media (max-width: 420px) {
+  .hero-visual { height: 420px; }
+  .phone-front { width: 182px; }
+  .phone-back { width: 160px; }
+  .chip { padding: 8px 10px 8px 8px; }
+  .chip-top { top: 90px; }
+  .chip-bottom { bottom: 50px; }
+}
+@media (prefers-reduced-motion: reduce) { .chip { animation: none; } }
 
 /* ── Sections ───────────────────────────────────────────── */
 
