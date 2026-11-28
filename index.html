@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dairy Bill Book – Milk Billing App for Dairies</title>
+  <meta name="description" content="Dairy Bill Book is a milk billing app for milkmen, dairy farms and milk collection centres. Record morning and evening milk, make monthly bills, print slips and see your real profit. Works offline.">
+  <meta name="theme-color" content="#1976d2">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dairy Bill Book – Milk Billing App for Dairies">
+  <meta property="og:description" content="Record milk deliveries, make monthly bills, print slips and see your real profit. Works offline, in any currency.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Dairy Bill Book",
+    "operatingSystem": "Android",
+    "applicationCategory": "BusinessApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.arslanaslam.milk_diary_app"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Reusable icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="#34A853" d="M3.6 2.3c-.3.3-.4.7-.4 1.2v17c0 .5.1.9.4 1.2l9.5-9.7z"/><path fill="#FBBC04" d="M16.3 15.2L13.1 12l3.2-3.2 3.9 2.2c1.1.6 1.1 1.6 0 2.2z"/><path fill="#EA4335" d="M16.3 15.2L13.1 12l-9.5 9.7c.4.4 1 .4 1.7.1z"/><path fill="#4285F4" d="M16.3 8.8L5.3 2.2c-.7-.4-1.3-.3-1.7.1l9.5 9.7z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <nav class="container nav" aria-label="Main">
+      <a class="brand" href="index.html">
+        <img src="assets/icon-192.png" alt="" width="38" height="38">
+        Dairy Bill Book
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-primary play-link" href="https://play.google.com/store/apps/details?id=com.arslanaslam.milk_diary_app" target="_blank" rel="noopener">Get the app</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Free on Google Play · Works offline</span>
+          <h1>Milk billing made <span>simple</span> for every dairy</h1>
+          <p class="lead">Record morning and evening milk for every customer, get a correct monthly bill in one tap, print slips and see your real profit. In any currency, anywhere in the world.</p>
+          <div class="hero-actions">
+            <a class="play-btn play-link" href="https://play.google.com/store/apps/details?id=com.arslanaslam.milk_diary_app" target="_blank" rel="noopener" aria-label="Get Dairy Bill Book on Google Play">
+              <svg aria-hidden="true"><use href="#i-play"/></svg>
+              <span><small>Get it on</small><strong>Google Play</strong></span>
+            </a>
+            <a class="btn btn-ghost" href="#screenshots">See the app</a>
+          </div>
+          <ul class="hero-points">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>No account needed</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>No ads</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>150+ currencies</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/screens/01-home.webp" alt="Dairy Bill Book home screen showing customers, milk and dues for November" width="540" height="960" fetchpriority="high">
+          <div class="floating"><span>✓</span> Bill ready in one tap</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What is it -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What is Dairy Bill Book?</span>
+          <h2>Your milk register, bills and accounts in one app</h2>
+          <p>Dairy Bill Book is a milk billing and record-keeping app for milkmen, dairy farms, milk collection centres and dairy shops. It replaces the paper register and the calculator: you record each day's milk, and the app works out every customer's bill, payments and balance for you.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <span class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3c3 4 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10z"/></svg></span>
+            <h3>Record</h3>
+            <p>Write morning and evening milk for each customer in a few taps, by litre or by milk quality.</p>
+          </div>
+          <div class="about-card reveal">
+            <span class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></svg></span>
+            <h3>Bill</h3>
+            <p>Monthly bills are made automatically. Share them, save a PDF statement or print a slip.</p>
+          </div>
+          <div class="about-card reveal">
+            <span class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></span>
+            <h3>Grow</h3>
+            <p>Track payments, dues and farm expenses, and see your real profit month by month.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Features</span>
+          <h2>Everything a dairy needs, nothing it doesn't</h2>
+          <p>Built with milkmen and dairy owners, for the way milk is really sold.</p>
+        </div>
+        <div class="features">
+          <article class="feature reveal">
+            <span class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M17 7.5c0-1.9-2.2-3-5-3s-5 1.1-5 3 2.2 3 5 3 5 1.1 5 3-2.2 3-5 3-5-1.1-5-3"/></svg></span>
+            <h3>Price milk your way</h3>
+            <p>Fixed rate, Fat + SNF, TS, your own fat rate table or a custom formula.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4V2M12 22v-2M4 12H2M22 12h-2M6 6 4.5 4.5M19.5 19.5 18 18M6 18l-1.5 1.5M19.5 4.5 18 6M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg></span>
+            <h3>Morning &amp; evening</h3>
+            <p>Cow, buffalo or any milk type. Fill a whole date range at once.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7zM14 3v5h5"/></svg></span>
+            <h3>Bills &amp; PDF statements</h3>
+            <p>Share bills on WhatsApp or any app, or save a full PDF statement.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/></svg></span>
+            <h3>Thermal printer slips</h3>
+            <p>Print on Bluetooth thermal printers, 53, 58 or 80 mm paper.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+            <h3>Customers &amp; suppliers</h3>
+            <p>Payments, advances and dues for every customer, plus supplier accounts.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M7 15l4-4 3 3 6-6"/></svg></span>
+            <h3>Expenses &amp; profit</h3>
+            <p>Feed, fodder, vet bills and salaries against milk sold and bought.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 18a5 5 0 0 1-.9-9.9A6 6 0 0 1 17.6 9 4.5 4.5 0 0 1 17 18zM12 11v6M9.5 13.5 12 11l2.5 2.5"/></svg></span>
+            <h3>Google Drive backup</h3>
+            <p>Automatic backup to your own Drive. Restore on a new phone any time.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+            <h3>Private &amp; offline</h3>
+            <p>Records stay on your phone. No account, no ads, works without internet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section class="section section-alt" id="screenshots">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Screenshots</span>
+          <h2>See Dairy Bill Book in action</h2>
+          <p>Tap a screenshot to see it full size.</p>
+        </div>
+        <div class="gallery">
+          <div class="gallery-track" id="gallery-track" tabindex="0" aria-label="App screenshots">
+            <figure class="shot"><button type="button" data-full="assets/screens/01-home-full.webp"><img src="assets/screens/01-home.webp" alt="Home: all customers with milk, bills and dues" width="540" height="960" loading="lazy"></button><figcaption>All your customers</figcaption></figure>
+            <figure class="shot"><button type="button" data-full="assets/screens/02-customer-full.webp"><img src="assets/screens/02-customer.webp" alt="Customer details with daily milk entries" width="540" height="960" loading="lazy"></button><figcaption>Daily deliveries</figcaption></figure>
+            <figure class="shot"><button type="button" data-full="assets/screens/03-print-full.webp"><img src="assets/screens/03-print.webp" alt="Thermal printer slip with business logo" width="540" height="960" loading="lazy"></button><figcaption>Print slips</figcaption></figure>
+            <figure class="shot"><button type="button" data-full="assets/screens/04-pdf-full.webp"><img src="assets/screens/04-pdf.webp" alt="PDF milk statement for a customer" width="540" height="960" loading="lazy"></button><figcaption>PDF bills</figcaption></figure>
+            <figure class="shot"><button type="button" data-full="assets/screens/05-rate-full.webp"><img src="assets/screens/05-rate.webp" alt="Pricing methods: fixed rate, Fat + SNF, TS, fat table, formula" width="540" height="960" loading="lazy"></button><figcaption>Price milk your way</figcaption></figure>
+            <figure class="shot"><button type="button" data-full="assets/screens/06-backup-full.webp"><img src="assets/screens/06-backup.webp" alt="Automatic Google Drive backup settings" width="540" height="960" loading="lazy"></button><figcaption>Auto backup</figcaption></figure>
+            <figure class="shot"><button type="button" data-full="assets/screens/07-charts-full.webp"><img src="assets/screens/07-charts.webp" alt="Profit and milk charts by month" width="540" height="960" loading="lazy"></button><figcaption>Real profit</figcaption></figure>
+            <figure class="shot"><button type="button" data-full="assets/screens/08-expenses-full.webp"><img src="assets/screens/08-expenses.webp" alt="Farm expenses and net profit for the month" width="540" height="960" loading="lazy"></button><figcaption>Farm expenses</figcaption></figure>
+          </div>
+          <div class="gallery-nav">
+            <button type="button" id="gallery-prev" aria-label="Previous screenshots"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg></button>
+            <button type="button" id="gallery-next" aria-label="Next screenshots"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Pricing</span>
+          <h2>Free to start. Premium when you grow.</h2>
+          <p>Everything you need every day is free. Premium adds tools for growing dairies.</p>
+        </div>
+        <div class="plans">
+          <div class="plan reveal">
+            <h3>Free</h3>
+            <p class="price"><strong>$0</strong> forever</p>
+            <ul>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Up to 20 customers</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Daily milk entries and all pricing methods</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Monthly bills, PDF statements and sharing</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Bluetooth thermal printing</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Payments, dues, suppliers and expenses</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Restore a Google Drive backup</li>
+            </ul>
+          </div>
+          <div class="plan premium reveal">
+            <span class="tag">7-DAY FREE TRIAL</span>
+            <h3>Premium</h3>
+            <p class="price">Monthly or yearly, via Google Play</p>
+            <ul>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Unlimited customers</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Automatic Google Drive backup</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Charts and profit insights</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Excel reports</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Your logo and payment QR on bills</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Reminders and one-tap payment reminders</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>App lock with fingerprint or PIN</li>
+            </ul>
+            <p class="note">Prices are shown in your local currency in the app. Cancel any time in Google Play.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions, answered</h2>
+        </div>
+        <div class="faq">
+          <details class="reveal"><summary>Do I need the internet?</summary><p>No. Daily entries, bills and reports all work offline. The internet is only needed for Google Drive backup and restore.</p></details>
+          <details class="reveal"><summary>Can I price milk by fat?</summary><p>Yes. Use Fat + SNF, TS, a fat rate table or your own formula. The app works out the rate from each reading.</p></details>
+          <details class="reveal"><summary>Which printers work?</summary><p>Bluetooth thermal printers with 53, 58 or 80 mm paper.</p></details>
+          <details class="reveal"><summary>Does it work in my currency?</summary><p>Yes. Choose from over 150 world currencies in Settings.</p></details>
+          <details class="reveal"><summary>What if I change my phone?</summary><p>Back up to your Google Drive (Premium), then restore on the new phone. Restoring is free.</p></details>
+          <details class="reveal"><summary>What happens if I stop Premium?</summary><p>Nothing is deleted. Your customers and records stay, and all the free features keep working.</p></details>
+          <details class="reveal"><summary>Is my data private?</summary><p>Yes. Your records are stored only on your phone, and backups go to your own Google Drive. We never see your records. Read the <a href="privacy.html">privacy policy</a>.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>Start your digital milk register today</h2>
+          <p>Free to download. No account, no ads. Your first bill takes a minute.</p>
+          <a class="play-btn play-link" href="https://play.google.com/store/apps/details?id=com.arslanaslam.milk_diary_app" target="_blank" rel="noopener" aria-label="Get Dairy Bill Book on Google Play">
+            <svg aria-hidden="true"><use href="#i-play"/></svg>
+            <span><small>Get it on</small><strong>Google Play</strong></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" width="38" height="38">Dairy Bill Book</a>
+        <p>© <span class="year">2026</span> Dairy Bill Book. All rights reserved.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="delete-data.html">Delete your data</a>
+        <a href="mailto:hi2youknow@gmail.com">Contact</a>
+        <a class="play-link" href="https://play.google.com/store/apps/details?id=com.arslanaslam.milk_diary_app" target="_blank" rel="noopener">Google Play</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Full-size screenshot viewer -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+    <button class="lb-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <button class="lb-prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg></button>
+    <img alt="">
+    <button class="lb-next" type="button" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
