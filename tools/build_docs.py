@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Builds privacy.html and delete-data.html from the app's Markdown files.
+"""Builds privacy.html and delete-data.html from the Markdown sources.
 
-    python3 tools/build_docs.py [path/to/Milk Diary app repo]
+    python3 tools/build_docs.py
 
-PRIVACY.md and DELETE_MY_DATA.md in the app repo stay the one source of
-truth (the app shows PRIVACY.md inside it). Run this after changing either
-file, then commit and push, so the website always says the same as the app.
+Sources, both in this website folder (content/):
+  - PRIVACY.md -> privacy.html
+  - DELETE_MY_DATA.md -> delete-data.html
+The website has its own copy of the privacy policy, separate from the
+app's (Milk Diary/PRIVACY.md), so each can be changed on its own. Run this
+after changing either file, then commit and push.
 
-The Markdown is turned into HTML by the app repo's own
-scripts/privacy_to_html.py, so both use exactly the same rules.
+The Markdown is turned into HTML by tools/markdown_to_html.py.
 """
 import html
 import importlib.util
@@ -17,19 +19,19 @@ import sys
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent
-APP = Path(sys.argv[1]) if len(sys.argv) > 1 else SITE.parent / "Milk Diary"
 
 PAGES = [
-    # (Markdown file in the app repo, output page, short browser-tab title)
-    ("PRIVACY.md", "privacy.html", "Privacy Policy"),
-    ("DELETE_MY_DATA.md", "delete-data.html", "Delete your data"),
+    # (Markdown source, output page, short browser-tab title)
+    (SITE / "content" / "PRIVACY.md", "privacy.html", "Privacy Policy"),
+    (SITE / "content" / "DELETE_MY_DATA.md", "delete-data.html",
+     "Delete your data"),
 ]
 
 
 def load_converter():
-    """Imports convert() from the app repo's privacy_to_html.py."""
-    path = APP / "scripts" / "privacy_to_html.py"
-    spec = importlib.util.spec_from_file_location("privacy_to_html", path)
+    """Imports convert() from tools/markdown_to_html.py."""
+    path = SITE / "tools" / "markdown_to_html.py"
+    spec = importlib.util.spec_from_file_location("markdown_to_html", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module.convert
@@ -120,7 +122,7 @@ def page(tab_title, title, updated, body):
 def main():
     convert = load_converter()
     for source, output, tab_title in PAGES:
-        markdown = (APP / source).read_text(encoding="utf-8")
+        markdown = source.read_text(encoding="utf-8")
         title, updated, body = convert(markdown)
         # A section-less intro (the "In short" lines) still gets a card.
         if not body.lstrip().startswith(("<section", "<blockquote")):

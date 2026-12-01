@@ -48,11 +48,13 @@ GitHub Pages republishes within a minute or two.
 
 ## When the privacy policy changes
 
-`PRIVACY.md` and `DELETE_MY_DATA.md` in the app repo are the source of truth
-(the app shows `PRIVACY.md` inside it). After editing them:
+`content/PRIVACY.md` and `content/DELETE_MY_DATA.md` in this folder are the
+sources of the two pages. The website's privacy policy is its own copy: the
+app has a separate one (`../Milk Diary/PRIVACY.md`), so change each where you
+need it. After editing either file here:
 
 ```bash
-python3 tools/build_docs.py "../Milk Diary"
+python3 tools/build_docs.py
 ```
 
 then commit and push. The privacy page URL never changes, so Play Console
