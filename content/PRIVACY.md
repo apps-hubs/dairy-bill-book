@@ -1,6 +1,6 @@
 # Privacy Policy — Dairy Bill Book
 
-**Last updated: 30 November 2026**
+**Last updated: 2 December 2026**
 
 > **In short:** your records stay on your phone. We have no server, no account system and no ads, and we never see your records. The app sends anonymous usage statistics and crash reports to help us fix bugs.
 
@@ -19,6 +19,7 @@
 - Your customers' names, and phone numbers and addresses if you add them
 - Milk deliveries, rates, payments and bills
 - Your settings, like business name and currency
+- The email of each Google account that has signed in to the app, so Premium and "Restore purchase" know which account a subscription belongs to
 
 All of this is saved **only on your phone**. None of it is sent to us or to anyone else.
 
@@ -67,7 +68,7 @@ To print bill slips, the app asks for the **Nearby devices** (Bluetooth) permiss
 
 ## ⭐ Premium subscription (optional)
 
-Premium is a **monthly or yearly** subscription bought through **Google Play**, with a **7-day free trial** for new subscribers. Google handles the payment under [Google's Privacy Policy](https://policies.google.com/privacy); the app and we **never** see your card, bank or wallet details. The app only asks Google Play whether this Google account has an active subscription, and saves that yes/no answer on your phone so Premium works offline. Cancel any time in **Google Play → Payments & subscriptions**; if you cancel during the free trial, you are not charged.
+Premium is a **monthly or yearly** subscription bought through **Google Play**, with a **7-day free trial** for new subscribers. Google handles the payment under [Google's Privacy Policy](https://policies.google.com/privacy); the app and we **never** see your card, bank or wallet details. The app only asks Google Play whether this Google account has an active subscription, and saves that yes/no answer on your phone so Premium works offline. Premium is linked to the Google account you sign in with inside the app: when you buy, the app gives Google Play a **scrambled code** made from that account (your email itself is never sent and can't be read back from the code), and Premium works only while that same account is signed in. If you sign out, Premium is switched off on this phone until you sign in again with that account; your subscription itself is not cancelled. So that "Restore purchase" can tell you which account a subscription belongs to, the app remembers on your phone the email of each Google account that has signed in to it; this list stays on your phone and is never sent anywhere. Cancel any time in **Google Play → Payments & subscriptions**; if you cancel during the free trial, you are not charged.
 
 The free version lets you add up to **20 customers**. Premium removes this limit. If your subscription ends, none of your customers or records are deleted or locked; you just can't add more than 20.
 
@@ -113,7 +114,7 @@ Uninstalling alone does **not** delete your Google Drive backup.
 
 - Your records, backups and settings: to provide the app you asked for (performance of a contract). They stay on your phone and in your own Google Drive.
 - Usage statistics and crash reports: our legitimate interest in fixing bugs and improving the app. You can object at any time by turning off **Share usage statistics** (shown in the EU, EEA, UK and Switzerland) or by emailing us.
-- Premium: Google Play handles the payment as the seller; the app only checks whether you have an active subscription.
+- Premium: Google Play handles the payment as the seller. To provide the subscription you bought (performance of a contract), the app checks whether you have an active subscription and gives Google Play a scrambled code made from the Google account signed in to the app, so Premium works only for that account.
 
 **Where data goes.** Usage statistics and crash reports are processed by Google (Firebase) and may be stored on servers outside your country, including the United States, under Google's standard contractual clauses.
 
